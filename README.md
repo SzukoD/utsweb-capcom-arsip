@@ -46,7 +46,7 @@ JavaScript hanya dipakai untuk **validasi form** (`assets/js/validasi.js`, perca
 
 **Keamanan dasar:** prepared statement (anti SQL injection), `htmlspecialchars` pada semua output (anti XSS), token CSRF pada semua form POST, `session_regenerate_id` saat login.
 
-**Footer** semua halaman berformat `@Copyright by 2452011320_M Dafa Dwi Saputra_TIF RP 24B CID`, diatur di `project1-web/config/identitas.php`.
+**Footer** semua halaman berformat `@Copyright by 24552011320_M Dafa Dwi Saputra_TIF RP 24B CID`, diatur di `project1-web/config/identitas.php`.
 
 ### Screenshot
 
