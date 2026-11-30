@@ -1,6 +1,7 @@
 # Arsip Capcom
 
-Tugas UTS Pemrograman Web 1, kelas TIF RP 24B CID, dosen Nova Agustina, S.T., M.Kom.
+Tugas UTS Pemrograman Web 1, kelas TIF RP 24B CID, 
+dosen Nova Agustina, S.T., M.Kom.
 
 Oleh: M Dafa Dwi Saputra (24552011320)
 
@@ -58,7 +59,7 @@ JavaScript hanya dipakai untuk **validasi form** (`assets/js/validasi.js`, perca
 
 | Menu utama (setelah login) | Tampilan mobile |
 |---|---|
-| ![Menu](screenshots/05-menu.png) | ![Mobile](screenshots/06-mobile-beranda.png) |
+| ![Menu](screenshots/05-menu.png) |
 
 ---
 
