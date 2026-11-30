@@ -1,0 +1,22 @@
+meta {
+  name: 3. Insert data (id kosong)
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/flow/insup_data.php
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  id: 
+  judul: Okami
+  genre: Action-adventure
+  tahun_debut: 2006
+  entri_terbaru: Okami HD (2017)
+  judul_terlaris: Okami HD
+  penjualan_juta: 1.5
+  deskripsi: Data uji untuk Create
+}

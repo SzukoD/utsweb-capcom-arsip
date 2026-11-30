@@ -1,0 +1,15 @@
+meta {
+  name: 5. Delete data (id=9)
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/flow/delete_data.php
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  id: 9
+}

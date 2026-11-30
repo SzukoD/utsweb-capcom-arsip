@@ -1,0 +1,15 @@
+meta {
+  name: 6. Insert gagal (data kurang)
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/flow/insup_data.php
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  judul: Tanpa genre
+}
