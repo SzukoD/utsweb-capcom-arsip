@@ -58,7 +58,6 @@ JavaScript hanya dipakai untuk **validasi form** (`assets/js/validasi.js`, perca
 | ![Login](screenshots/03-login-validasi.png) | ![Registrasi](screenshots/04-registrasi-validasi.png) |
 
 | Menu utama (setelah login) |
-|---|---|
 | ![Menu](screenshots/05-menu.png) |
 
 ---
