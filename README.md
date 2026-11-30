@@ -94,8 +94,6 @@ Seperti di materi, `insup_data.php` menggabungkan insert dan update: **id kosong
 
 ### Screenshot Bruno
 
-> Jalankan keenam request di koleksi Bruno, lalu simpan tangkapan layarnya ke folder `screenshots/` dengan nama berikut.
-
 | Get semua data | Get satu data |
 |---|---|
 | ![Get semua](screenshots/api-1-get-semua.png) | ![Get satu](screenshots/api-2-get-satu.png) |
